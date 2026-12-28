@@ -9,7 +9,7 @@
 ![Quickshell](https://img.shields.io/badge/Widgets-Quickshell-7dcfff?style=flat-square&labelColor=1a1b26)
 ![Palette](https://img.shields.io/badge/Palette-Tokyo_Night_Pixel-9ece6a?style=flat-square&labelColor=1a1b26)
 
-![Preview](assets/preview.png)
+![Preview](assets/fastfetch.png)
 
 </div>
 
