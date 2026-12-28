@@ -1,0 +1,33 @@
+#![enable(implicit_some)]
+(
+    default_album_art_path: None,
+    show_song_table_header: true,
+    draw_borders: true,
+    browser_column_widths: [20, 38, 42],
+    background_color: "#1a1b26",
+    text_color: "#c0caf5",
+    header_background_color: "#16161e",
+    modal_background_color: "#16161e",
+    tab_bar: (
+        enabled: true,
+        active_style: (fg: "#1a1b26", bg: "#7aa2f7", modifiers: ("Bold")),
+        inactive_style: (fg: "#565f89", bg: "#16161e"),
+    ),
+    highlighted_item_style: (fg: "#7dcfff", modifiers: ("Bold")),
+    current_item_style: (fg: "#1a1b26", bg: "#bb9af7", modifiers: ("Bold")),
+    borders_style: (fg: "#7aa2f7"),
+    highlight_border_style: (fg: "#7dcfff"),
+    symbols: (song: "♪", dir: "▪", marker: "▶ "),
+    progress_bar: (
+        symbols: ["█", "▓", "░"],
+        track_style: (fg: "#292e42"),
+        elapsed_style: (fg: "#7aa2f7"),
+        thumb_style: (fg: "#7dcfff"),
+    ),
+    scrollbar: (
+        symbols: ["│", "█", "▲", "▼"],
+        track_style: (fg: "#24283b"),
+        ends_style: (fg: "#7aa2f7"),
+        thumb_style: (fg: "#bb9af7"),
+    ),
+)

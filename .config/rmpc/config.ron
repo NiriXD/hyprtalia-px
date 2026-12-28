@@ -1,0 +1,7 @@
+#![enable(implicit_some)]
+(
+    address: "127.0.0.1:6600",
+    theme: "minimal_black",
+    cache_dir: "/home/niri/Music/youtube",
+    youtube_method: Ytdlp,
+)

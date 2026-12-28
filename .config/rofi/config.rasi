@@ -1,0 +1,13 @@
+configuration { modes: [drun]; show-icons: true; display-drun: ">"; }
+* { background-color: transparent; text-color: #c0caf5; font: "MapleMono NF 11"; border-radius: 0px; }
+window { width: 500px; background-color: #1a1b26; border: 3px solid; border-color: #7aa2f7; padding: 14px; }
+mainbox { children: [ inputbar, listview ]; spacing: 10px; }
+inputbar { background-color: #16161e; border: 2px solid; border-color: #414868; padding: 8px 12px; children: [ prompt, entry ]; spacing: 8px; }
+prompt { text-color: #bb9af7; }
+entry { text-color: #c0caf5; placeholder: "just get on with it..."; placeholder-color: #565f89; }
+listview { lines: 6; columns: 1; fixed-height: true; spacing: 4px; }
+element { padding: 8px 10px; border: 2px solid; border-color: #292e42; background-color: #16161e; spacing: 10px; }
+element normal.normal, element alternate.normal { background-color: #16161e; text-color: #c0caf5; }
+element selected.normal { background-color: #24283b; border: 2px solid; border-color: #7dcfff; text-color: #7dcfff; }
+element-text { background-color: transparent; text-color: inherit; }
+element-icon { background-color: transparent; size: 22px; }

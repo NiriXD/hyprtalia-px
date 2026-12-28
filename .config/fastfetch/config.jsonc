@@ -1,0 +1,35 @@
+{
+  "logo": {
+    "type": "sixel",
+    "source": "~/.config/fastfetch/arch_pixel.png",
+    "width": 28,
+    "height": 15,
+    "padding": { "top": 1, "left": 2, "right": 3 }
+  },
+  "display": {
+    "separator": " ▸ ",
+    "constants": ["║ ▪ ", "\u001b[91G║"],
+    "color": { "keys": "#7dcfff", "title": "#bb9af7", "output": "#c0caf5" },
+    "key": { "width": 16, "paddingLeft": 0 }
+  },
+  "modules": [
+    { "type": "custom", "format": "╔════════════════════════════════════════════════════════╗", "outputColor": "#7aa2f7" },
+    { "type": "title", "format": "║ {user-name}@{host-name}  █▓▒░{$2}", "color": { "user": "#7dcfff", "at": "#565f89", "host": "#bb9af7" } },
+    { "type": "custom", "format": "╠════════════════════════════════════════════════════════╣", "outputColor": "#414868" },
+    { "type": "os", "key": "{$1}OS", "format": "{pretty-name} {arch}{$2}", "keyColor": "#7aa2f7" },
+    { "type": "kernel", "key": "{$1}KERNEL", "format": "{release}{$2}", "keyColor": "#7aa2f7" },
+    { "type": "wm", "key": "{$1}WM", "format": "{pretty-name} ({protocol-name}){$2}", "keyColor": "#bb9af7" },
+    { "type": "shell", "key": "{$1}SHELL", "format": "{pretty-name} {version}{$2}", "keyColor": "#bb9af7" },
+    { "type": "terminal", "key": "{$1}TERM", "format": "{pretty-name} {version}{$2}", "keyColor": "#7dcfff" },
+    { "type": "packages", "key": "{$1}PKGS", "format": "{all}{$2}", "keyColor": "#7dcfff" },
+    { "type": "cpu", "key": "{$1}CPU", "format": "{name}{$2}", "keyColor": "#9ece6a" },
+    { "type": "gpu", "key": "{$1}GPU", "format": "{name}{$2}", "keyColor": "#9ece6a" },
+    { "type": "memory", "key": "{$1}RAM", "format": "{used} / {total} ({percentage}){$2}", "keyColor": "#e0af68" },
+    { "type": "disk", "folders": "/", "key": "{$1}DISK", "format": "{size-used} / {size-total} ({size-percentage}){$2}", "keyColor": "#e0af68" },
+    { "type": "uptime", "key": "{$1}UPTIME", "format": "{days}d {hours}h {minutes}m{$2}", "keyColor": "#f7768e" },
+    { "type": "custom", "format": "╠════════════════════════════════════════════════════════╣", "outputColor": "#414868" },
+    { "type": "colors", "key": "{$1}PALETTE", "symbol": "block", "block": { "range": [1, 8], "width": 3 }, "keyColor": "#bb9af7" },
+    { "type": "custom", "format": "\u001b[2A\u001b[91G║", "outputColor": "#c0caf5" },
+    { "type": "custom", "format": "╚════════════════════════════════════════════════════════╝", "outputColor": "#7aa2f7" }
+  ]
+}

@@ -1,0 +1,15 @@
+* { border-radius: 0px; outline-width: 0px; box-shadow: none; font-family: "MapleMono NF", monospace; }
+window, .background { background-color: #1a1b26; color: #c0caf5; }
+headerbar, toolbar, menubar, .primary-toolbar { background-color: #16161e; color: #c0caf5; border-bottom: 2px solid #292e42; padding: 4px; }
+entry { background-color: #16161e; color: #7dcfff; border: 2px solid #414868; padding: 4px 8px; }
+entry:focus { border-color: #7aa2f7; }
+button { background-color: #24283b; color: #c0caf5; border: 2px solid #414868; padding: 4px 8px; }
+button:hover { background-color: #292e42; border-color: #7aa2f7; color: #7dcfff; }
+.sidebar, .sidebar list, placessidebar, placessidebar list { background-color: #16161e; color: #a9b1d6; border-right: 2px solid #292e42; }
+placessidebar row:selected, .sidebar row:selected { background-color: #24283b; color: #7dcfff; border-left: 3px solid #7aa2f7; }
+iconview, treeview.view, .view { background-color: #1a1b26; color: #c0caf5; }
+iconview:selected, treeview.view:selected, .view:selected { background-color: #24283b; color: #7dcfff; border: 2px solid #7aa2f7; }
+scrollbar slider { background-color: #414868; min-width: 8px; min-height: 8px; }
+scrollbar slider:hover { background-color: #7aa2f7; }
+menu, .popup { background-color: #16161e; color: #c0caf5; border: 2px solid #7aa2f7; }
+menuitem:hover { background-color: #24283b; color: #7dcfff; }

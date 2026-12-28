@@ -1,0 +1,15 @@
+* { border: none; border-radius: 0px; font-family: "Terminus", "MapleMono NF", monospace; font-size: 13px; font-weight: bold; min-height: 0; }
+window#waybar { background: transparent; color: #c0caf5; }
+window#waybar > box { padding: 4px 6px 6px 6px; }
+#workspaces button { padding: 3px 9px; margin: 2px 3px 4px 3px; color: #565f89; background: #16161e; border: 2px solid #292e42; box-shadow: 3px 3px 0px #15161e; }
+#workspaces button.active { color: #1a1b26; background: #7aa2f7; border: 2px solid #c0caf5; box-shadow: 3px 3px 0px #15161e; }
+#workspaces button:hover { color: #c0caf5; background: #24283b; border: 2px solid #7aa2f7; }
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #tray, #custom-media, #custom-power { padding: 3px 10px; margin: 2px 4px 4px 4px; background: #1a1b26; color: #c0caf5; border: 2px solid #414868; box-shadow: 3px 3px 0px #15161e; }
+#clock { color: #7dcfff; border-color: #7aa2f7; }
+#memory { color: #9ece6a; border-color: #9ece6a; }
+#pulseaudio { color: #bb9af7; border-color: #bb9af7; }
+#network { color: #73daca; border-color: #73daca; }
+#battery { color: #e0af68; border-color: #e0af68; }
+#custom-power { color: #f7768e; border-color: #f7768e; padding: 3px 11px 3px 9px; }
+
+#clock.date { padding: 3px 10px; margin: 2px 4px 4px 4px; background: #1a1b26; color: #bb9af7; border: 2px solid #bb9af7; box-shadow: 3px 3px 0px #15161e; }

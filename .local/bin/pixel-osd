@@ -1,0 +1,13 @@
+#!/bin/sh
+case "$1" in
+  vol-up)   wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+ ;;
+  vol-down) wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%- ;;
+  vol-mute) wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle ;;
+  brt-up)   brightnessctl -e4 -n2 set 5%+ ;;
+  brt-down) brightnessctl -e4 -n2 set 5%- ;;
+esac
+pkill -f "osd/shell.qml" 2>/dev/null
+case "$1" in
+  brt-*) OSD_MODE=brt quickshell -p /home/niri/.config/quickshell/osd/shell.qml >/dev/null 2>&1 & ;;
+  *)     OSD_MODE=vol quickshell -p /home/niri/.config/quickshell/osd/shell.qml >/dev/null 2>&1 & ;;
+esac

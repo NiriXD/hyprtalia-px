@@ -1,0 +1,9 @@
+configuration { show-icons: true; }
+* { background-color: transparent; }
+window { width: 100%; background-color: rgba(0, 0, 0, 0.85); padding: 185px 0px; }
+mainbox { children: [ listview ]; }
+listview { lines: 1; columns: 7; flow: horizontal; fixed-height: true; spacing: -42px; }
+element { orientation: vertical; padding: 28px 0px 0px 0px; background-color: transparent; border: 0px; }
+element selected.normal { padding: 0px 0px 28px 0px; background-color: transparent; border: 0px; }
+element-icon { size: 320px; }
+element-text { enabled: false; }
