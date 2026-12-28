@@ -1,9 +1,45 @@
-# hyprtalia-px
+<div align="center">
 
-Tokyo Night Pixel rice for Arch Linux and Hyprland (hyprlua).
+# 👾 hyprtalia-px
 
-## Included Components
-- **Compositor & Bar:** Hyprland (hyprland.lua), Waybar, Hyprlock, Mako
-- **Quickshell Widgets:** Slanted Wallpaper Carousel (Super + W), macOS-style Control Center, Segmented Pixel OSD
-- **Terminal & CLI:** Foot, Fish, Starship, Fastfetch (Sixel pixel Arch logo), rmpc, btop, cava
-- **Apps & Boot:** pcmanfm (GTK3), phinger-cursors-light, Tokyo Night TTY /etc/issue, 1366x768 GRUB Pixel Theme
+**Tokyo Night Pixel Rice for Arch Linux & Hyprland (`hyprlua`)**
+
+![Arch Linux](https://shields.io)
+![Hyprland](https://shields.io)
+![Quickshell](https://shields.io)
+![Palette](https://shields.io)
+
+![Preview](assets/preview.png)
+
+</div>
+
+---
+
+## ✨ Features
+
+- **Compositor & HUD:** Hyprland (`hyprlua`) paired with a pixel-framed **Waybar** (left time block, center date block, right system HUD).
+- **Custom Quickshell Widgets (`0 MB` idle RAM):**
+  - **Slanted Wallpaper Carousel (`Super + W`):** Smooth angled preview carousel that swaps wallpapers via `swaybg` and syncs `Hyprlock`.
+  - **macOS-Style Control Center:** Click the Waybar power icon to toggle Wi-Fi, Bluetooth, MPD playback, Display brightness, Sound volume, and power actions.
+  - **Segmented Pixel OSD:** Floating bottom-center volume and brightness bar triggered by hardware media keys via `pixel-osd`.
+- **Terminal & CLI Suite:** `foot` terminal (`Sixel` pixel Arch logo in `fastfetch`), `fish` shell (with `tty1` auto-launch), `starship`, `rmpc`, `btop`, and `cava`.
+- **Apps & Notifications:** Crisp `0px` Tokyo Night GTK3 styling for `pcmanfm`, `mako` pixel alerts, `hyprlock`, and `phinger-cursors-light` (`32px`).
+- **Power-On Continuity:** Custom `1366x768` 9-slice pixel **GRUB** theme and 16-color Tokyo Night **TTY** `/etc/issue` login console.
+
+## ⌨️ Keybinds
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Super + W` | Open slanted Quickshell wallpaper carousel |
+| `XF86Audio*` / `XF86MonBrightness*` | Adjust volume/brightness with floating Pixel OSD |
+| Waybar Power Icon | Toggle macOS-style Tokyo Night Control Center |
+
+## 🚀 Quick Install
+
+```bash
+git clone https://github.com
+cd hyprtalia-px
+./install.sh
+```
+
+> **Note:** Optional boot assets (`/etc/issue` and the `1366x768` GRUB theme) are stored inside `system/` if you want to apply them manually.
