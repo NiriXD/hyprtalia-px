@@ -4,10 +4,10 @@
 
 **Tokyo Night Pixel Rice for Arch Linux & Hyprland (`hyprlua`)**
 
-![Arch Linux](https://shields.io)
-![Hyprland](https://shields.io)
-![Quickshell](https://shields.io)
-![Palette](https://shields.io)
+![Arch Linux](https://img.shields.io/badge/OS-Arch_Linux-7aa2f7?style=flat-square&labelColor=1a1b26)
+![Hyprland](https://img.shields.io/badge/WM-Hyprland_(hyprlua)-bb9af7?style=flat-square&labelColor=1a1b26)
+![Quickshell](https://img.shields.io/badge/Widgets-Quickshell-7dcfff?style=flat-square&labelColor=1a1b26)
+![Palette](https://img.shields.io/badge/Palette-Tokyo_Night_Pixel-9ece6a?style=flat-square&labelColor=1a1b26)
 
 ![Preview](assets/preview.png)
 
@@ -37,7 +37,7 @@
 ## 🚀 Quick Install
 
 ```bash
-git clone https://github.com
+git clone https://github.com/NiriXD/hyprtalia-px.git
 cd hyprtalia-px
 ./install.sh
 ```
